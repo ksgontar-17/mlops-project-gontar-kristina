@@ -226,3 +226,7 @@ __marimo__/
 
 .env
 *.pkl
+
+# local data and keys
+data/
+secretkeys.py
