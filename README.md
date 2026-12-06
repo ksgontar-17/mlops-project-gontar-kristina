@@ -11,14 +11,26 @@
 В проекте используются общедоступные данные о предложениях жилья на Airbnb. Таблица состоит из 5724 объявлений, 13 столбцов, данные читаются напрямую из S3-совместимого хранилища через boto3. Для доступа нужны ключи, которые передаются через переменные окружения
 
 ## Структура проекта
-- `notebooks/` — ноутбуки обучения и Pipeline
-- `src/` — скрипт обучения
-- `artifacts/` — сохраненная модель
-- `Dockerfile.train` — образ контейнера обучения
-- `requirements-train.txt` — зависимости контейнера обучения
-- `compose.yaml` — запуск сервисов через Docker Compose
-- `.env.example` — шаблон переменных окружения (параметры и ключи S3)
-- `.dockerignore` — файлы, которые не попадают в Docker-образ
+```
+mlops-project-gontar-kristina/
+├── notebooks/
+│   ├── 01_training.ipynb     # обучение модели
+│   └── 02_pipeline.ipynb     # sklearn Pipeline, сохранение model.pkl
+├── src/
+│   ├── train.py              # скрипт обучения
+│   └── api.py                # FastAPI-приложение
+├── artifacts/
+│   └── .gitkeep              # папка для локального model.pkl (в Git не хранится)
+├── Dockerfile.train          # образ для обучения
+├── Dockerfile.api            # образ для API
+├── requirements-train.txt    # зависимости контейнера обучения
+├── requirements-api.txt      # зависимости контейнера API
+├── compose.yaml              # запуск сервисов train и api
+├── .env.example              # шаблон переменных окружения (параметры и ключи S3)
+├── .dockerignore             # что не попадает в Docker-образ
+├── .gitignore                # что не попадает в Git
+└── README.md
+```
 
 ## Настройка S3
 Ключи не хранятся в Git. Нужно задать переменные окружения (как в шаблоне `.env.example`):
@@ -31,17 +43,25 @@
 ## Модель
 Единый sklearn Pipeline: ColumnTransformer (числовые признаки: заполнение пропусков медианой, категориальные: one-hot кодирование) и RandomForestRegressor, обучаемый на логарифме цены, поэтому Pipeline возвращает цену в обычных единицах. Объявления дороже 99-го перцентиля цены исключаются как выбросы до разбиения на train/test. Обученный Pipeline сохраняется в `artifacts/model.pkl`.
 
-## Запуск обучения (Docker)
+## Запуск (Docker Compose)
 1. Создайте файл `.env` из шаблона и впишите свои значения:
    ```bash
    cp .env.example .env
    ```
-2. Запустите обучение:
+2. Запустите обучение и API одной командой:
    ```bash
    docker compose up --build
    ```
-3. Контейнер `train` прочитает данные из S3, обучит модель, выведет метрики, сохранит `model.pkl` в Docker volume `model_data` и завершится с кодом 0.
+   Сначала сервис `train` читает данные из S3, обучает модель, выводит метрики, сохраняет `model.pkl` в Docker volume `model_data` и завершается с кодом 0. После этого стартует сервис `api`, который загружает модель из того же volume.
+3. API доступен на `http://localhost:8000`.
 4. Проверить, что модель появилась в volume:
    ```bash
    docker run --rm -v mlops-hw1_model_data:/artifacts alpine ls -lh /artifacts
    ```
+5. Пример запроса:
+   ```bash
+   curl -X POST http://localhost:8000/predict \
+     -H "Content-Type: application/json" \
+     -d '{"latitude": 51.51, "longitude": -0.12, "accommodates": 2, "bathrooms": 1.0, "bedrooms": 1.0, "beds": 1.0, "minimum_nights": 2, "neighbourhood_cleansed": "Westminster", "property_type": "Entire rental unit", "room_type": "Entire home/apt"}'
+   ```
+6. Остановить: `docker compose down`
