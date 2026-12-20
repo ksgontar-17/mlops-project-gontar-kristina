@@ -1,0 +1,27 @@
+name: Tests
+
+on: [push, pull_request]
+
+jobs:
+  test:
+    runs-on: ubuntu-latest
+    steps:
+      # 1.скачать код репозитория
+      - name: Checkout code
+        uses: actions/checkout@v6
+
+      # 2.установить Python той же версии, что и в Docker
+      - name: Set up Python
+        uses: actions/setup-python@v6
+        with:
+          python-version: "3.11"
+
+      # 3.установить зависимости
+      - name: Install dependencies
+        run: |
+          python -m pip install --upgrade pip
+          pip install -r requirements-test.txt
+
+      # 4.запустить тесты
+      - name: Run tests
+        run: pytest -v

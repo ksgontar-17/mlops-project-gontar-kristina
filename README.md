@@ -13,6 +13,9 @@
 ## Структура проекта
 ```
 mlops-project-gontar-kristina/
+├── .github/
+│   └── workflows/
+│       └── tests.yml         # CI, запуск pytest в GitHub Actions
 ├── notebooks/
 │   ├── 01_training.ipynb     # обучение модели
 │   └── 02_pipeline.ipynb     # sklearn Pipeline, сохранение model.pkl
@@ -79,3 +82,6 @@ mlops-project-gontar-kristina/
 
 ## Тесты
 Тесты лежат в папке `tests/` и запускаются командой `pytest`. Они не требуют S3, Docker и полного обучения, так как чтение из S3 заменено искусственным клиентом, а модель обучается на маленьком наборе данных. Проверяется чтение и подготовка данных, преобразования и количество предсказаний Pipeline, сохранение и загрузка Pipeline, а также запрос `POST /predict` через FastAPI TestClient.
+
+## CI
+Workflow `.github/workflows/tests.yml` запускается при каждом `push` и `pull_request`. Результаты запусков видны на вкладке **Actions** репозитория.
