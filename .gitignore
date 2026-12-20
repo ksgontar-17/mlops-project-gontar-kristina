@@ -230,3 +230,7 @@ __marimo__/
 # local data and keys
 data/
 secretkeys.py
+
+# MLflow
+mlruns/
+mlflow.db
