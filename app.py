@@ -62,6 +62,12 @@ if base.empty or new.empty:
     st.error("В выбранном столбце нет значений хотя бы в одном из файлов.")
     st.stop()
 
+def show_chart(chart: alt.Chart) -> None:
+    try:
+        st.altair_chart(chart, width="stretch")
+    except TypeError:
+        st.altair_chart(chart, use_container_width=True)
+
 
 def summarize(series: pd.Series) -> dict:
     return {
@@ -103,7 +109,7 @@ def show_sample(title: str, df: pd.DataFrame, series: pd.Series) -> None:
     if missing:
         st.caption(f"Пропущенных значений в столбце: {missing} (они не учитываются).")
 
-    st.altair_chart(histogram(series, f"Распределение: {title.lower()}"), width="stretch")
+    show_chart(histogram(series, f"Распределение: {title.lower()}"))
     with st.expander("Все статистики и первые строки файла"):
         st.dataframe(pd.Series(stats, name="значение").to_frame().style.format("{:.2f}"))
         st.dataframe(df.head(20))
@@ -141,7 +147,7 @@ with chart_left:
         )
         .properties(title="Плотность распределения (размер выборок не влияет)", height=300)
     )
-    st.altair_chart(density, width="stretch")
+    show_chart(density)
 with chart_right:
     boxplot = (
         alt.Chart(combined)
@@ -153,9 +159,8 @@ with chart_right:
         )
         .properties(title="Ящик с усами: медиана, квартили и выбросы", height=300)
     )
-    st.altair_chart(boxplot, width="stretch")
+    show_chart(boxplot)
 
-# ---------- 6. Статистический тест ----------
 ks_stat, p_value = ks_2samp(base, new)
 mean_change = (new.mean() / base.mean() - 1) * 100 if base.mean() else float("nan")
 
