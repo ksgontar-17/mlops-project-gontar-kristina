@@ -39,6 +39,16 @@ def read_data() -> pd.DataFrame:
     return pd.read_csv(response["Body"])
 
 
+def prepare_data(df: pd.DataFrame):
+    # убираем аномально дорогие объявления (выше 99-го процентиля)
+    price_cap = df[TARGET].quantile(0.99)
+    df = df[df[TARGET] <= price_cap].copy()
+
+    return train_test_split(
+        df[FEATURES], df[TARGET], test_size=0.2, random_state=42
+    )
+
+
 def build_pipeline() -> Pipeline:
     preprocess = ColumnTransformer(
         transformers=[
@@ -61,13 +71,7 @@ def main() -> None:
     df = read_data()
     print("Данные загружены из S3:", df.shape)
 
-    # убираем аномально дорогие объявления (выше 99-го процентиля)
-    price_cap = df[TARGET].quantile(0.99)
-    df = df[df[TARGET] <= price_cap].copy()
-
-    X_train, X_test, y_train, y_test = train_test_split(
-        df[FEATURES], df[TARGET], test_size=0.2, random_state=42
-    )
+    X_train, X_test, y_train, y_test = prepare_data(df)
 
     pipeline = build_pipeline()
     pipeline.fit(X_train, y_train)
