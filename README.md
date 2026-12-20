@@ -16,6 +16,7 @@ mlops-project-gontar-kristina/
 ├── notebooks/
 │   ├── 01_training.ipynb     # обучение модели
 │   └── 02_pipeline.ipynb     # sklearn Pipeline, сохранение model.pkl
+│   └── 03_mlflow.ipynb       # эксперименты MLflow
 ├── src/
 │   ├── train.py              # скрипт обучения
 │   └── api.py                # FastAPI-приложение
@@ -65,3 +66,6 @@ mlops-project-gontar-kristina/
      -d '{"latitude": 51.51, "longitude": -0.12, "accommodates": 2, "bathrooms": 1.0, "bedrooms": 1.0, "beds": 1.0, "minimum_nights": 2, "neighbourhood_cleansed": "Westminster", "property_type": "Entire rental unit", "room_type": "Entire home/apt"}'
    ```
 6. Остановить: `docker compose down`
+
+## Эксперименты (MLflow)
+В ноутбуке `notebooks/03_mlflow.ipynb` я подключила MLflow к обучению модели из `src/train.py`. Для каждого запуска MLflow записывает настройки модели (`n_estimators` и `max_depth`), результаты на тестовой выборке (MAE, RMSE, R^2) и сохраняет обученный Pipeline. Всего было сделано три запуска с разными параметрами, сравнение выведено в ноутбуке через mlflow.search_runs().
