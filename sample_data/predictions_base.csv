@@ -1,0 +1,568 @@
+latitude,longitude,accommodates,bathrooms,bedrooms,beds,minimum_nights,neighbourhood_cleansed,property_type,room_type,prediction,price
+51.48483716413908,-0.0617602479443566,1,1.0,0.0,1.0,5.0,Southwark,Private room in rental unit,Private room,160.96,109.6
+51.54109,-0.18046,4,1.0,1.0,2.0,1.0,Camden,Entire condo,Entire home/apt,194.75,135.0
+51.60007,-0.13793,2,1.0,1.0,1.0,3.0,Haringey,Entire condo,Entire home/apt,162.93,131.33
+51.39875,0.087368,4,1.0,2.0,3.0,2.0,Bromley,Private room in guest suite,Private room,151.78,171.5
+51.52517,-0.07652,6,1.0,2.0,3.0,1.0,Hackney,Entire rental unit,Entire home/apt,265.06,378.5
+51.49238810000001,-0.0625121,2,1.0,1.0,1.0,2.0,Southwark,Private room in rental unit,Private room,75.08,48.5
+51.43477,0.04381,2,2.0,1.0,1.0,1.0,Bromley,Private room in home,Private room,56.69,217.0
+51.58691,-0.08017,2,1.0,1.0,1.0,3.0,Haringey,Entire rental unit,Entire home/apt,99.78,179.0
+51.513393444491214,-0.135898167505114,8,2.0,2.0,5.0,1.0,Westminster,Entire townhouse,Entire home/apt,487.18,333.0
+51.40571,-0.06036,2,1.0,1.0,1.0,7.0,Bromley,Entire rental unit,Entire home/apt,96.67,76.71
+51.50208,-0.09113,2,1.0,1.0,1.0,2.0,Southwark,Private room in rental unit,Private room,112.02,108.5
+51.4998,-0.23439,5,1.5,3.0,4.0,2.0,Hammersmith and Fulham,Entire home,Entire home/apt,231.26,388.0
+51.4397316,0.0210526,6,3.5,4.0,3.0,3.0,Lewisham,Entire home,Entire home/apt,366.53,416.08
+51.46187,-0.16897,6,1.0,2.0,3.0,1.0,Wandsworth,Entire rental unit,Entire home/apt,226.66,267.5
+51.53994,-0.48755,1,1.0,1.0,1.0,1.0,Hillingdon,Private room in rental unit,Private room,59.49,35.0
+51.52116,-0.46996,1,1.5,1.0,1.0,2.0,Hillingdon,Private room in home,Private room,59.95,174.5
+51.4905952,-0.1984781,6,2.0,2.0,3.0,2.0,Kensington and Chelsea,Entire rental unit,Entire home/apt,328.45,345.5
+51.53892398943446,-0.1031887035222857,2,1.0,1.0,1.0,1.0,Islington,Private room in guesthouse,Private room,93.08,97.0
+51.51600324950029,-0.2605063339904351,2,1.0,1.0,2.0,3.0,Ealing,Private room in rental unit,Private room,76.6,79.0
+51.4952396416467,-0.2109663900956491,2,1.0,0.0,1.0,1.0,Hammersmith and Fulham,Entire rental unit,Entire home/apt,103.33,98.67
+51.46008,-0.13788,2,1.0,1.0,1.0,1.0,Lambeth,Private room in home,Private room,73.98,71.0
+51.5139,-0.19875,1,1.0,1.0,1.0,2.0,Kensington and Chelsea,Entire condo,Entire home/apt,153.36,305.5
+51.56303,-0.26695,4,1.0,2.0,2.0,1.0,Brent,Entire rental unit,Entire home/apt,166.37,157.3
+51.5261779,-0.1693318,2,1.0,1.0,1.0,1.0,Westminster,Entire rental unit,Entire home/apt,117.45,123.0
+51.50431,0.12513,6,1.0,3.0,3.0,1.0,Bexley,Entire home,Entire home/apt,219.79,163.0
+51.568255971341856,0.0128492195121164,2,1.0,1.0,1.0,1.0,Waltham Forest,Private room in rental unit,Private room,76.89,144.93
+51.4782,-0.2204,6,1.0,3.0,3.0,1.0,Hammersmith and Fulham,Private room in townhouse,Private room,185.38,143.0
+51.54686,-0.07199,2,1.0,1.0,1.0,6.0,Hackney,Private room in condo,Private room,91.06,154.0
+51.54004573825166,-0.1655581120867972,5,1.0,3.0,3.0,2.0,Camden,Entire rental unit,Entire home/apt,334.84,360.0
+51.57678,-0.11958,2,1.0,1.0,1.0,1.0,Haringey,Entire rental unit,Entire home/apt,127.06,229.0
+51.50693,-0.14785,2,1.0,0.0,1.0,1.0,Westminster,Entire rental unit,Entire home/apt,183.92,136.94
+51.49374,-0.20197,4,2.0,2.0,2.0,3.0,Kensington and Chelsea,Entire serviced apartment,Entire home/apt,341.97,252.33
+51.48385043316591,-0.1727809349486129,2,1.0,1.0,1.0,3.0,Kensington and Chelsea,Entire rental unit,Entire home/apt,235.32,253.4
+51.47249655299885,-0.1750387934435142,3,0.5,1.0,2.0,1.0,Wandsworth,Private room in rental unit,Private room,85.97,92.0
+51.54697,-0.22517,1,1.0,1.0,1.0,1.0,Brent,Private room in rental unit,Private room,81.31,35.0
+51.44418763001914,-0.3960714116692543,2,1.0,1.0,1.0,1.0,Hounslow,Private room in home,Private room,68.36,109.0
+51.51559721141009,-0.069895999462351,4,2.0,2.0,2.0,1.0,Tower Hamlets,Entire rental unit,Entire home/apt,270.73,679.2
+51.43747,0.04237,10,3.0,4.0,7.0,2.0,Bromley,Entire home,Entire home/apt,325.43,630.5
+51.49535375546316,-0.1330365613102913,6,2.0,2.0,4.0,1.0,Westminster,Entire home,Entire home/apt,473.85,396.0
+51.401917,-0.083471,1,1.0,1.0,1.0,1.0,Croydon,Private room in home,Private room,54.51,43.0
+51.5521,-0.04636,9,3.0,4.0,5.0,4.0,Hackney,Entire townhouse,Entire home/apt,405.17,322.5
+51.60934,0.01855,1,,1.0,1.0,2.0,Waltham Forest,Private room in rental unit,Private room,66.6,45.0
+51.6290585,-0.1741324,2,1.0,1.0,1.0,1.0,Barnet,Private room in condo,Private room,65.21,63.0
+51.48524550949438,0.0663968317593793,4,2.0,2.0,2.0,3.0,Greenwich,Entire rental unit,Entire home/apt,234.59,192.33
+51.49324,-0.11632,4,1.0,2.0,2.0,3.0,Lambeth,Entire rental unit,Entire home/apt,269.8,175.67
+51.61105097758445,-0.1786886538131309,8,3.0,3.0,4.0,1.0,Barnet,Entire rental unit,Entire home/apt,288.09,252.0
+51.4747943244366,-0.1167352872236823,4,2.0,2.0,1.0,4.0,Lambeth,Entire condo,Entire home/apt,216.31,173.25
+51.50064,-0.01786,4,2.0,2.0,2.0,5.0,Tower Hamlets,Entire serviced apartment,Entire home/apt,300.54,256.8
+51.43085,-0.15022,2,1.0,1.0,1.0,7.0,Wandsworth,Entire rental unit,Entire home/apt,137.59,141.14
+51.603399137015295,-0.1429304510902601,4,1.0,2.0,2.0,3.0,Barnet,Entire rental unit,Entire home/apt,217.88,111.42
+51.53215,-0.10084,6,2.5,4.0,5.0,3.0,Islington,Entire rental unit,Entire home/apt,416.68,629.67
+51.49035,-0.11586,5,2.0,3.0,3.0,1.0,Lambeth,Entire home,Entire home/apt,447.92,229.0
+51.52159898428085,-0.1708214613261251,2,1.0,1.0,1.0,1.0,Westminster,Entire rental unit,Entire home/apt,134.68,169.0
+51.51134,-0.22275,2,1.0,1.0,1.0,3.0,Hammersmith and Fulham,Entire rental unit,Entire home/apt,198.99,246.0
+51.4617039206166,-0.1531096021223265,1,1.0,1.0,0.0,1.0,Wandsworth,Private room in home,Private room,88.11,97.0
+51.49405,-0.18676,2,1.0,1.0,1.0,2.0,Kensington and Chelsea,Entire serviced apartment,Entire home/apt,202.19,137.0
+51.39633428141648,-0.0891790024162239,6,1.0,2.0,2.0,5.0,Croydon,Entire rental unit,Entire home/apt,191.73,95.86
+51.4809,-0.08259,5,1.0,2.0,2.0,1.0,Southwark,Entire rental unit,Entire home/apt,183.02,169.67
+51.53320169487658,-0.2039313688874244,4,1.0,1.0,2.0,2.0,Brent,Entire rental unit,Entire home/apt,193.52,211.5
+51.51165,-0.31224,2,1.0,1.0,1.0,1.0,Ealing,Entire rental unit,Entire home/apt,126.62,99.2
+51.41677,-0.1589,1,1.0,1.0,1.0,1.0,Merton,Private room in home,Private room,57.77,87.0
+51.52988,-0.01802,1,1.0,1.0,1.0,1.0,Tower Hamlets,Private room in rental unit,Private room,56.28,58.0
+51.54101556963207,-0.1761039838733584,2,0.5,1.0,1.0,1.0,Camden,Private room in rental unit,Private room,88.11,132.0
+51.539998,-0.1330185,8,3.0,3.0,4.0,1.0,Camden,Entire home,Entire home/apt,475.64,474.0
+51.4563698693358,-0.1140452304864568,2,0.5,1.0,1.0,1.0,Lambeth,Private room in rental unit,Private room,78.09,112.0
+51.51084,-0.18879,4,1.0,1.0,2.0,2.0,Westminster,Entire rental unit,Entire home/apt,194.82,217.5
+51.49528,0.10611,4,1.0,3.0,3.0,2.0,Greenwich,Entire home,Entire home/apt,184.68,165.5
+51.47263121563557,0.183842803788,3,1.0,1.0,1.0,2.0,Bexley,Entire condo,Entire home/apt,69.72,143.0
+51.537373368986486,-0.0590084861488738,1,1.0,1.0,1.0,2.0,Hackney,Private room in rental unit,Private room,94.91,188.5
+51.558731987869976,-0.1215420472721454,4,2.0,2.0,3.0,3.0,Islington,Entire rental unit,Entire home/apt,218.26,256.76
+51.5134972,-0.0492687,2,6.0,1.0,1.0,1.0,Tower Hamlets,Private room in rental unit,Private room,71.97,73.04
+51.48687,0.00851,5,2.0,2.0,4.0,4.0,Greenwich,Entire rental unit,Entire home/apt,251.6,173.74
+51.521480560302734,-0.0740970000624656,4,1.0,1.0,2.0,2.0,Tower Hamlets,Entire rental unit,Entire home/apt,168.59,188.5
+51.57540609241199,0.0284179861304033,7,2.0,4.0,4.0,2.0,Redbridge,Entire home,Entire home/apt,269.63,250.0
+51.54281,0.01599,4,1.0,2.0,3.0,4.0,Newham,Entire condo,Entire home/apt,173.12,137.0
+51.466507,-0.126485,2,1.0,1.0,1.0,1.0,Lambeth,Private room in home,Private room,87.97,115.0
+51.51223373413086,-0.0199999995529651,2,1.0,1.0,1.0,2.0,Tower Hamlets,Entire condo,Entire home/apt,179.33,175.5
+51.509267523986445,-0.0662021727471967,2,1.0,1.0,1.0,2.0,Tower Hamlets,Entire rental unit,Entire home/apt,163.67,234.0
+51.51624469999999,0.0096402,4,2.0,2.0,2.0,2.0,Newham,Entire serviced apartment,Entire home/apt,196.71,187.5
+51.5489626,-0.1697959,4,2.5,3.0,2.0,1.0,Camden,Entire condo,Entire home/apt,327.45,970.0
+51.36766,-0.09962,4,2.5,2.0,0.0,2.0,Croydon,Entire rental unit,Entire home/apt,202.47,124.5
+51.47147,-0.21004,4,1.0,2.0,3.0,1.0,Hammersmith and Fulham,Entire rental unit,Entire home/apt,279.7,252.0
+51.51831106589516,-0.1297313599030496,2,1.0,1.0,1.0,1.0,Camden,Entire rental unit,Entire home/apt,262.93,268.0
+51.5243,-0.41758,4,1.0,1.0,1.0,1.0,Hillingdon,Entire home,Entire home/apt,133.23,182.59
+51.48565556300582,0.0918510845194288,1,1.5,1.0,1.0,7.0,Greenwich,Private room in home,Private room,40.46,30.86
+51.430196356367176,-0.0601954279642982,2,1.0,1.0,1.0,5.0,Lewisham,Entire rental unit,Entire home/apt,110.24,104.67
+51.514535405856414,-0.0732712337206379,2,1.0,1.0,1.0,1.0,Tower Hamlets,Entire rental unit,Entire home/apt,141.63,126.33
+51.54854906253315,0.131949233278225,2,1.0,1.0,1.0,1.0,Barking and Dagenham,Private room in home,Private room,65.37,71.0
+51.47417,-0.10763,4,2.0,2.0,2.0,5.0,Lambeth,Entire condo,Entire home/apt,207.45,240.0
+51.51669,-0.18032,3,1.0,1.0,1.0,1.0,Westminster,Entire rental unit,Entire home/apt,248.05,126.0
+51.516945,-0.1321954,6,2.0,3.0,3.0,1.0,Camden,Entire serviced apartment,Entire home/apt,472.41,337.5
+51.38161695266466,-0.2256701410767733,7,1.5,4.0,4.0,3.0,Sutton,Entire home,Entire home/apt,351.32,300.67
+51.57387,-0.13688,2,1.0,1.0,1.0,7.0,Haringey,Entire rental unit,Entire home/apt,123.01,210.14
+51.50925945777847,-0.1963079081773703,2,1.0,0.0,1.0,3.0,Kensington and Chelsea,Entire rental unit,Entire home/apt,158.68,137.67
+51.4261017,0.0137553,4,1.0,2.0,2.0,3.0,Lewisham,Entire home,Entire home/apt,171.88,76.33
+51.51448,-0.15643,2,1.0,1.0,1.0,1.0,Westminster,Entire rental unit,Entire home/apt,273.12,572.8
+51.42540633800151,-0.2153784636285778,6,2.0,2.0,3.0,5.0,Merton,Entire rental unit,Entire home/apt,288.13,170.0
+51.665354129477215,-0.0809680785120181,2,1.0,1.0,1.0,1.0,Enfield,Private room in home,Private room,81.95,66.0
+51.49727,-0.20597,8,2.5,4.0,4.0,3.0,Kensington and Chelsea,Entire condo,Entire home/apt,444.8,358.0
+51.58073,-0.0712,1,1.5,1.0,1.0,5.0,Haringey,Private room in rental unit,Private room,70.02,63.2
+51.51965616715496,-0.1746134553321197,6,2.0,3.0,3.0,3.0,Westminster,Entire rental unit,Entire home/apt,512.71,620.04
+51.54117,-0.13793,5,1.0,1.0,1.0,4.0,Camden,Entire rental unit,Entire home/apt,247.55,244.75
+51.49259,-0.13975,2,1.0,1.0,1.0,5.0,Westminster,Entire rental unit,Entire home/apt,285.1,201.0
+51.488,-0.20629,5,1.0,2.0,2.0,1.0,Hammersmith and Fulham,Entire condo,Entire home/apt,278.01,207.0
+51.54066258339002,0.0095935202081198,2,1.0,1.0,1.0,1.0,Newham,Private room in home,Private room,87.95,40.0
+51.58907862199411,-0.0209101984133805,6,2.0,3.0,4.0,4.0,Waltham Forest,Entire home,Entire home/apt,214.81,219.75
+51.43712621321679,-0.1258542761206627,3,1.0,2.0,2.0,3.0,Lambeth,Entire rental unit,Entire home/apt,150.39,135.33
+51.48445,-0.20236,6,1.0,1.0,3.0,1.0,Hammersmith and Fulham,Entire rental unit,Entire home/apt,356.35,216.8
+51.54215262871417,0.0099846049985317,1,1.0,1.0,1.0,1.0,Newham,Private room in home,Private room,48.32,37.0
+51.5616356,-0.1146332,6,2.0,2.0,3.0,3.0,Islington,Entire rental unit,Entire home/apt,221.64,325.33
+51.48137,-0.1129,1,1.0,1.0,1.0,3.0,Lambeth,Private room in home,Private room,51.76,53.67
+51.50117909999999,-0.2639928,4,2.0,2.0,2.0,5.0,Ealing,Entire rental unit,Entire home/apt,253.41,142.0
+51.58474607474335,-0.0783784062321671,3,1.0,1.0,2.0,1.0,Haringey,Room in hotel,Private room,99.35,139.0
+51.4512339,-0.2015037,5,2.0,2.0,2.0,4.0,Wandsworth,Entire rental unit,Entire home/apt,204.54,146.0
+51.49784,-0.13701,6,2.0,3.0,3.0,7.0,Westminster,Entire rental unit,Entire home/apt,563.94,558.71
+51.47352,-0.1141,2,1.0,1.0,1.0,2.0,Lambeth,Entire condo,Entire home/apt,123.46,143.0
+51.4927107,-0.0070586,4,1.0,1.0,4.0,1.0,Tower Hamlets,Entire condo,Entire home/apt,194.95,135.0
+51.52119,-0.05806,5,2.0,2.0,3.0,1.0,Tower Hamlets,Entire rental unit,Entire home/apt,244.22,169.5
+51.50175507831027,-0.4171374812722206,1,1.0,0.0,1.0,1.0,Hillingdon,Private room in rental unit,Private room,61.99,69.0
+51.6223,-0.14135,1,1.5,1.0,1.0,2.0,Barnet,Private room in home,Private room,67.58,50.83
+51.51465,-0.16146,2,1.0,1.0,1.0,1.0,Westminster,Private room in rental unit,Private room,123.46,109.0
+51.48292832567108,-0.0621254106458726,1,1.0,0.0,1.0,3.0,Southwark,Private room in rental unit,Private room,178.98,205.67
+51.5517695,-0.0959423,2,1.0,1.0,1.0,1.0,Islington,Entire condo,Entire home/apt,121.3,189.0
+51.5831551,-0.1050818,2,1.0,1.0,1.0,4.0,Haringey,Private room in home,Private room,89.6,101.5
+51.5446,-0.15389,2,1.0,1.0,1.0,7.0,Camden,Entire rental unit,Entire home/apt,176.01,238.86
+51.52215803662268,-0.1669888852339185,2,1.0,1.0,1.0,3.0,Westminster,Entire rental unit,Entire home/apt,160.29,241.67
+51.50468,-0.25674,7,2.5,2.0,2.0,1.0,Ealing,Entire rental unit,Entire home/apt,233.08,145.0
+51.50029417909144,-0.1886263439694402,2,1.0,1.0,2.0,1.0,Kensington and Chelsea,Entire rental unit,Entire home/apt,233.22,205.0
+51.50089,0.09017,1,1.5,1.0,1.0,1.0,Greenwich,Private room in home,Private room,55.52,66.0
+51.49154,-0.03887,5,2.0,2.0,3.0,3.0,Lewisham,Entire condo,Entire home/apt,236.69,118.67
+51.43808,0.01275,2,1.0,1.0,1.0,2.0,Lewisham,Entire rental unit,Entire home/apt,102.53,144.5
+51.486413808239455,-0.0649206310171277,5,1.0,1.0,3.0,1.0,Southwark,Entire rental unit,Entire home/apt,168.62,256.0
+51.63541,-0.1299,2,1.5,1.0,1.0,2.0,Enfield,Private room in home,Private room,81.39,78.5
+51.51825,-0.06894,2,3.0,1.0,1.0,1.0,Tower Hamlets,Private room in home,Private room,73.56,72.0
+51.47588,-0.19889,4,1.0,2.0,2.0,2.0,Hammersmith and Fulham,Private room in home,Private room,200.85,148.5
+51.5935,-0.16475,1,1.0,1.0,1.0,2.0,Barnet,Private room in home,Private room,62.26,72.0
+51.49625,-0.06883,3,1.0,2.0,1.0,2.0,Southwark,Entire rental unit,Entire home/apt,184.2,235.5
+51.5120942,-0.1427053,4,1.0,1.0,2.0,2.0,Westminster,Entire rental unit,Entire home/apt,335.95,287.5
+51.52594482530256,-0.1921769093502717,3,1.0,2.0,2.0,3.0,Westminster,Entire condo,Entire home/apt,251.49,262.47
+51.4937,-0.05932,2,1.0,1.0,1.0,2.0,Southwark,Private room in rental unit,Private room,81.22,70.18
+51.41521627281779,-0.2009527757763862,4,1.0,1.0,2.0,2.0,Merton,Entire rental unit,Entire home/apt,202.7,137.0
+51.5023,-0.2671,4,2.0,2.0,2.0,2.0,Ealing,Entire home,Entire home/apt,242.92,259.0
+51.578630929525126,-0.2509085404244941,5,2.0,3.0,2.0,2.0,Barnet,Entire home,Entire home/apt,238.84,193.0
+51.48604576772574,0.1672283560037613,1,1.0,1.0,0.0,1.0,Bexley,Private room in home,Private room,48.52,32.87
+51.5134972,-0.0492687,2,6.0,1.0,1.0,1.0,Tower Hamlets,Private room in rental unit,Private room,71.97,73.04
+51.52897,-0.20173,10,2.0,5.0,6.0,7.0,Westminster,Entire villa,Entire home/apt,446.28,352.13
+51.52706,-0.13732,2,1.0,1.0,1.0,1.0,Camden,Room in hotel,Private room,106.8,97.5
+51.52824616296244,-0.0760292261838913,4,1.0,1.0,1.0,3.0,Hackney,Entire rental unit,Entire home/apt,179.16,213.0
+51.42053,-0.30333,4,1.0,1.0,2.0,1.0,Kingston upon Thames,Entire condo,Entire home/apt,184.1,166.0
+51.52040083450396,-0.1582302359177577,3,1.0,1.0,2.0,1.0,Westminster,Private room in condo,Private room,128.13,242.0
+51.47011,-0.13245,4,1.0,2.0,2.0,2.0,Lambeth,Entire rental unit,Entire home/apt,221.44,173.0
+51.5359039,-0.0214661,2,1.0,1.0,1.0,3.0,Tower Hamlets,Private room in rental unit,Private room,93.39,153.0
+51.4984597,-0.2087432,3,1.0,1.0,2.0,2.0,Kensington and Chelsea,Entire rental unit,Entire home/apt,167.31,183.5
+51.5115547,-0.2492716,2,2.0,1.0,1.0,2.0,Ealing,Private room in rental unit,Private room,83.93,85.0
+51.5745093,-0.1036009,7,1.0,3.0,3.0,1.0,Haringey,Entire rental unit,Entire home/apt,185.26,201.75
+51.5377452,-0.1419204,5,1.0,2.0,0.0,2.0,Camden,Entire rental unit,Entire home/apt,275.21,187.5
+51.5109029,-0.1936759,2,1.0,1.0,1.0,1.0,Kensington and Chelsea,Entire rental unit,Entire home/apt,131.61,160.22
+51.45588,-0.02139,6,2.0,3.0,6.0,5.0,Lewisham,Entire condo,Entire home/apt,238.62,213.2
+51.5167544,-0.1102273,2,1.0,1.0,1.0,1.0,City of London,Room in aparthotel,Entire home/apt,226.72,180.9
+51.42069,-0.08125,1,1.0,1.0,1.0,2.0,Lambeth,Private room in rental unit,Private room,72.31,160.0
+51.52312,-0.07531,8,1.0,2.0,4.0,1.0,Tower Hamlets,Entire rental unit,Entire home/apt,291.84,266.0
+51.4657535,-0.1560078,9,1.0,1.0,9.0,1.0,Wandsworth,Room in hotel,Private room,131.42,119.0
+51.510770194438734,-0.1806904362371218,4,1.0,2.0,2.0,2.0,Westminster,Entire rental unit,Entire home/apt,442.77,328.09
+51.49308,-0.18678,5,1.5,2.0,2.0,3.0,Kensington and Chelsea,Entire serviced apartment,Entire home/apt,325.63,304.5
+51.48470529999999,0.017177,2,1.0,1.0,1.0,2.0,Greenwich,Private room in home,Private room,109.48,91.9
+51.55914,-0.09836,6,2.0,2.0,2.0,3.0,Islington,Entire townhouse,Entire home/apt,263.03,372.67
+51.55862227962495,-0.0103989243507385,6,1.0,3.0,2.0,7.0,Waltham Forest,Entire home,Entire home/apt,188.43,194.72
+51.50499,-0.21027,9,5.0,5.0,6.0,3.0,Kensington and Chelsea,Entire townhouse,Entire home/apt,768.48,987.2
+51.460778897952856,-0.0670001355307544,2,1.0,1.0,1.0,1.0,Southwark,Entire rental unit,Entire home/apt,122.62,130.0
+51.4621511,-0.3651088,2,1.0,1.0,1.0,1.0,Hounslow,Entire rental unit,Entire home/apt,117.78,111.0
+51.60211412224443,-0.072078366131596,4,1.0,2.0,2.0,1.0,Haringey,Entire rental unit,Entire home/apt,205.12,194.0
+51.5357491,0.0620856,2,1.0,1.0,1.0,1.0,Newham,Private room in home,Private room,79.58,39.0
+51.4434938,-0.4142137,4,1.0,1.0,1.0,2.0,Hounslow,Entire rental unit,Entire home/apt,115.57,114.5
+51.434580911688,-0.0488644838333129,2,1.0,1.0,1.0,1.0,Lewisham,Private room in bed and breakfast,Private room,94.61,58.0
+51.51369972127268,-0.1903603276258103,2,1.0,1.0,1.0,1.0,Westminster,Room in hotel,Private room,112.78,212.0
+51.51641,-0.07786,2,1.0,1.0,1.0,1.0,City of London,Room in hotel,Private room,276.86,209.0
+51.51688509650854,-0.1727381693115237,4,1.0,1.0,2.0,2.0,Westminster,Entire rental unit,Entire home/apt,184.78,192.0
+51.5046256,-0.0988011999999999,2,0.0,1.0,1.0,1.0,Southwark,Entire serviced apartment,Entire home/apt,177.36,260.0
+51.49329685170381,-0.1679230901726927,2,1.0,1.0,1.0,1.0,Kensington and Chelsea,Entire rental unit,Entire home/apt,278.82,134.09
+51.50989796848554,-0.1959341215447177,8,1.0,3.0,3.0,3.0,Kensington and Chelsea,Entire rental unit,Entire home/apt,293.31,530.0
+51.58474,0.00579,7,1.5,4.0,6.0,4.0,Waltham Forest,Entire home,Entire home/apt,254.56,402.5
+51.51295,-0.1415,5,1.0,1.0,3.0,1.0,Westminster,Entire rental unit,Entire home/apt,294.39,164.0
+51.58922,-0.06147,2,1.0,1.0,1.0,5.0,Haringey,Entire rental unit,Entire home/apt,120.07,146.2
+51.53891,0.08066,4,1.0,2.0,2.0,3.0,Barking and Dagenham,Entire rental unit,Entire home/apt,176.43,137.67
+51.5164056,-0.1901467,4,1.0,2.0,2.0,1.0,Westminster,Entire rental unit,Entire home/apt,254.89,443.0
+51.47287,-0.09217,2,1.0,1.0,1.0,3.0,Southwark,Entire condo,Entire home/apt,141.97,108.67
+51.48851771976041,-0.1803766319044445,8,2.5,4.0,5.0,3.0,Kensington and Chelsea,Entire rental unit,Entire home/apt,595.9,637.33
+51.51052,-0.03837,1,1.0,1.0,1.0,7.0,Tower Hamlets,Private room in condo,Private room,70.29,72.04
+51.47118,-0.08591,2,1.0,1.0,1.0,4.0,Southwark,Private room in condo,Private room,86.3,74.75
+51.52604,-0.08115,2,1.0,1.0,1.0,2.0,Hackney,Entire rental unit,Entire home/apt,226.77,168.0
+51.44217450000001,-0.0208214,3,1.0,1.0,3.0,1.0,Lewisham,Shared room in hostel,Shared room,59.38,29.0
+51.46188,-0.1716,7,2.0,2.0,3.0,1.0,Wandsworth,Entire serviced apartment,Entire home/apt,264.85,344.5
+51.45732701296507,-0.1889220625162124,3,1.0,1.0,1.0,1.0,Wandsworth,Entire rental unit,Entire home/apt,167.4,146.05
+51.538252735534186,-0.1096079349580451,6,1.5,3.0,4.0,1.0,Islington,Entire home,Entire home/apt,325.93,526.75
+51.52681,-0.03249,2,1.0,2.0,1.0,1.0,Tower Hamlets,Entire condo,Entire home/apt,223.26,170.0
+51.62418,-0.17514,4,1.0,1.0,1.0,1.0,Barnet,Entire home,Entire home/apt,142.15,93.0
+51.38266,-0.08187,3,1.0,2.0,2.0,3.0,Croydon,Entire rental unit,Entire home/apt,119.2,75.89
+51.44625331805814,-0.070178704229733,2,1.0,1.0,1.0,5.0,Southwark,Entire rental unit,Entire home/apt,109.35,129.2
+51.4860684,0.0109448,2,1.0,1.0,1.0,2.0,Greenwich,Entire condo,Entire home/apt,146.72,102.71
+51.63244,0.00583,2,1.0,1.0,1.0,1.0,Waltham Forest,Private room in rental unit,Private room,71.89,65.85
+51.61284548337738,-0.1771725111905448,2,1.0,1.0,1.0,1.0,Barnet,Entire rental unit,Entire home/apt,154.43,350.0
+51.59689,-0.19497,2,1.0,1.0,1.0,1.0,Barnet,Private room in rental unit,Private room,92.16,44.73
+51.5129507,-0.1496007,6,1.5,3.0,3.0,2.0,Westminster,Entire rental unit,Entire home/apt,370.85,231.85
+51.44242,-0.20027,6,2.5,3.0,3.0,4.0,Wandsworth,Entire home,Entire home/apt,447.43,423.75
+51.5160002,-0.1788987,4,2.0,2.0,2.0,3.0,Westminster,Entire rental unit,Entire home/apt,416.74,191.6
+51.4972398,-0.161382,5,2.0,2.0,2.0,2.0,Kensington and Chelsea,Entire rental unit,Entire home/apt,452.81,330.0
+51.604481,0.03893,2,1.0,1.0,0.0,1.0,Redbridge,Entire guesthouse,Entire home/apt,118.99,84.0
+51.582161318108895,-0.0183761576868848,2,1.0,1.0,1.0,2.0,Waltham Forest,Entire rental unit,Entire home/apt,86.38,126.0
+51.54196,-0.13103,8,2.0,2.0,1.0,1.0,Camden,Entire home,Entire home/apt,380.63,340.0
+51.47272,-0.18365,4,2.0,2.0,2.0,1.0,Hammersmith and Fulham,Entire condo,Entire home/apt,269.53,320.0
+51.5169328018221,-0.0618588952319652,4,2.0,4.0,1.0,2.0,Tower Hamlets,Private room in rental unit,Private room,213.13,96.0
+51.55897,-0.12082,3,2.0,1.0,2.0,3.0,Islington,Entire rental unit,Entire home/apt,183.3,197.0
+51.4934,-0.07528,8,2.5,2.0,4.0,3.0,Southwark,Entire rental unit,Entire home/apt,332.47,262.33
+51.47749,-0.16893,1,1.0,1.0,1.0,2.0,Wandsworth,Private room in rental unit,Private room,68.69,68.5
+51.4958547,-0.1891299,4,1.0,1.0,,1.0,Kensington and Chelsea,Room in hotel,Private room,160.71,571.0
+51.52801,-0.11548,4,1.0,1.0,2.0,3.0,Islington,Entire rental unit,Entire home/apt,191.21,181.33
+51.4991,-0.22717,4,1.0,2.0,2.0,1.0,Hammersmith and Fulham,Entire rental unit,Entire home/apt,185.95,218.0
+51.53737,-0.07599,3,1.0,1.0,2.0,2.0,Hackney,Entire rental unit,Entire home/apt,153.23,167.5
+51.51191001086903,-0.0566194206476211,6,1.0,2.0,4.0,2.0,Tower Hamlets,Entire rental unit,Entire home/apt,186.73,205.5
+51.49210553924546,0.0725498246855226,1,1.0,1.0,1.0,4.0,Greenwich,Private room in condo,Private room,99.51,47.25
+51.4738797,-0.0890721999999999,3,1.0,1.0,2.0,1.0,Southwark,Entire rental unit,Entire home/apt,77.43,65.0
+51.5119038,0.0064513,2,0.5,1.0,1.0,1.0,Tower Hamlets,Entire condo,Entire home/apt,185.09,167.0
+51.595374978546346,-0.330053803704835,2,0.5,1.0,1.0,1.0,Harrow,Private room in home,Private room,73.89,82.0
+51.43818322080853,-0.1986151470446069,2,0.5,1.0,1.0,2.0,Merton,Private room in rental unit,Private room,94.47,57.06
+51.5128958,-0.1343846,5,2.0,2.0,3.0,5.0,Westminster,Entire condo,Entire home/apt,445.91,693.0
+51.48834,-0.20742,2,1.0,1.0,1.0,1.0,Hammersmith and Fulham,Entire rental unit,Entire home/apt,174.43,104.0
+51.53372,-0.11561,6,1.0,2.0,3.0,2.0,Islington,Entire condo,Entire home/apt,268.33,270.5
+51.5179311,-0.1699439,4,1.0,1.0,2.0,1.0,Westminster,Room in hotel,Private room,140.47,213.0
+51.54563522338867,-0.1727789938449859,4,2.0,2.0,2.0,5.0,Camden,Entire rental unit,Entire home/apt,260.19,383.21
+51.45262552615068,0.1292960356107438,1,1.0,1.0,1.0,3.0,Bexley,Private room in home,Private room,53.64,35.0
+51.53779,-0.43435,1,1.5,1.0,1.0,3.0,Hillingdon,Entire condo,Entire home/apt,96.05,171.33
+51.43108,-0.18129,4,1.0,0.0,2.0,2.0,Wandsworth,Entire condo,Entire home/apt,168.95,183.0
+51.53015358499297,-0.2075001381627834,2,1.0,1.0,1.0,1.0,Westminster,Entire condo,Entire home/apt,129.15,226.0
+51.48083,-0.06611,6,1.5,3.0,3.0,1.0,Southwark,Entire rental unit,Entire home/apt,198.22,124.0
+51.52175392208593,-0.1745616739929289,7,1.0,3.0,4.0,1.0,Westminster,Entire serviced apartment,Entire home/apt,254.76,215.0
+51.50042,-0.31199,4,2.0,3.0,2.0,2.0,Ealing,Private room in condo,Private room,165.55,122.0
+51.49413,0.12586,2,1.0,1.0,1.0,2.0,Bexley,Private room in home,Private room,70.79,120.0
+51.57022345122851,-0.0780429354313342,2,1.0,1.0,1.0,3.0,Hackney,Private room in rental unit,Private room,85.19,186.67
+51.59743,-0.22399,2,1.0,1.0,1.0,1.0,Barnet,Private room in bed and breakfast,Private room,82.01,229.0
+51.5112,-0.1320881,2,1.0,1.0,1.0,1.0,Westminster,Entire rental unit,Entire home/apt,211.19,386.67
+51.50854025299942,0.1164061948657035,1,0.5,1.0,1.0,5.0,Greenwich,Private room in home,Private room,50.86,60.6
+51.52433923302144,-0.197157601050111,4,0.0,1.0,2.0,2.0,Westminster,Entire rental unit,Entire home/apt,177.58,75.0
+51.51938,-0.10164,5,1.0,2.0,3.0,2.0,City of London,Entire serviced apartment,Entire home/apt,278.79,260.0
+51.57753556930615,-0.0298172312753084,4,1.0,2.0,2.0,3.0,Waltham Forest,Entire rental unit,Entire home/apt,191.65,151.67
+51.51638884438833,-0.2143454593082459,2,1.0,1.0,1.0,1.0,Kensington and Chelsea,Private room in rental unit,Private room,116.75,135.8
+51.5780184,-0.3693867,2,1.0,1.0,1.0,1.0,Harrow,Private room in home,Private room,64.91,81.0
+51.4105,-0.2321,2,1.0,1.0,1.0,2.0,Merton,Entire rental unit,Entire home/apt,163.93,140.1
+51.518730820212575,-0.0779710703259767,2,1.0,1.0,1.0,1.0,Tower Hamlets,Entire serviced apartment,Entire home/apt,227.97,243.0
+51.5522245,-0.1365303,6,2.5,3.0,6.0,1.0,Camden,Entire home,Entire home/apt,358.82,943.67
+51.45395,-0.11157,4,1.0,2.0,2.0,1.0,Lambeth,Entire rental unit,Entire home/apt,201.17,366.5
+51.61741668959576,-0.2612609846557578,6,1.0,2.0,3.0,4.0,Barnet,Entire rental unit,Entire home/apt,199.84,143.0
+51.5909,-0.07584,2,1.0,1.0,1.0,2.0,Haringey,Private room in home,Private room,85.21,95.5
+51.45993,-0.16347,6,2.0,5.0,3.0,5.0,Wandsworth,Entire townhouse,Entire home/apt,442.46,530.8
+51.5818179,-0.3177445,2,1.0,1.0,1.0,1.0,Harrow,Room in hotel,Private room,77.85,64.0
+51.43805,-0.21304,2,1.0,1.0,1.0,1.0,Wandsworth,Private room in home,Private room,172.43,207.0
+51.49984,-0.03344,1,1.0,1.0,1.0,3.0,Southwark,Private room in townhouse,Private room,64.08,64.67
+51.57500049202327,-0.1966102722904746,6,1.5,2.0,3.0,2.0,Barnet,Entire rental unit,Entire home/apt,199.08,303.5
+51.53705,-0.03111,2,1.0,1.0,1.0,4.0,Tower Hamlets,Entire rental unit,Entire home/apt,165.33,137.0
+51.50332,-0.26612,10,2.0,3.0,9.0,3.0,Ealing,Entire home,Entire home/apt,372.84,284.33
+51.511391351783104,-0.2143568003601963,6,2.0,3.0,3.0,2.0,Kensington and Chelsea,Entire home,Entire home/apt,405.52,688.5
+51.5119578,-0.0890099,2,1.0,1.0,1.0,1.0,City of London,Entire serviced apartment,Entire home/apt,185.39,288.39
+51.53448,-0.0942,2,1.0,1.0,1.0,2.0,Islington,Entire rental unit,Entire home/apt,159.02,190.5
+51.50063,-0.25726,2,1.0,1.0,1.0,1.0,Ealing,Entire rental unit,Entire home/apt,136.88,111.0
+51.5248283434311,-0.0922571751241945,1,1.0,1.0,1.0,2.0,Islington,Private room in rental unit,Private room,76.57,82.0
+51.52996508273881,0.01382091829452,2,1.5,1.0,1.0,1.0,Newham,Private room in rental unit,Private room,80.5,66.19
+51.49079645170512,-0.1627580573616515,6,3.0,3.0,3.0,2.0,Kensington and Chelsea,Entire rental unit,Entire home/apt,510.98,588.0
+51.6163,-0.17284,12,2.5,4.0,7.0,4.0,Barnet,Entire rental unit,Entire home/apt,304.64,205.1
+51.55052713431983,-0.1310354663141445,6,1.5,4.0,4.0,2.0,Camden,Entire home,Entire home/apt,378.0,456.5
+51.550738124735645,-0.2827274031081057,4,1.0,1.0,2.0,1.0,Brent,Private room in rental unit,Private room,103.79,234.0
+51.48178,-0.13557,4,1.0,2.0,2.0,2.0,Wandsworth,Entire rental unit,Entire home/apt,275.67,281.0
+51.49902,-0.19242,4,1.0,1.0,2.0,5.0,Kensington and Chelsea,Entire rental unit,Entire home/apt,209.56,270.6
+51.48624663963279,-0.1346904736137472,5,1.0,1.0,3.0,1.0,Westminster,Entire rental unit,Entire home/apt,240.72,417.0
+51.4425,-0.07931,10,4.5,5.0,6.0,7.0,Southwark,Entire home,Entire home/apt,430.73,632.68
+51.5545242,-0.177933,6,2.0,3.0,4.0,5.0,Camden,Entire condo,Entire home/apt,390.91,355.32
+51.55495599867028,0.0141087546944618,8,1.0,4.0,4.0,1.0,Waltham Forest,Entire home,Entire home/apt,275.07,204.0
+51.49679185422829,-0.0916052850922359,5,1.5,3.0,3.0,1.0,Southwark,Entire condo,Entire home/apt,249.35,320.0
+51.3389957,-0.1189077,3,1.0,1.0,2.0,3.0,Croydon,Entire rental unit,Entire home/apt,115.23,115.0
+51.60837,-0.19227,4,2.0,2.0,2.0,2.0,Barnet,Entire rental unit,Entire home/apt,215.0,475.0
+51.43767563404951,-0.0125966633483722,2,0.5,1.0,1.0,1.0,Lewisham,Private room in rental unit,Private room,78.99,137.0
+51.63364,-0.1413,2,1.0,0.0,1.0,1.0,Barnet,Entire condo,Entire home/apt,174.22,79.0
+51.525776,-0.168289,1,1.0,1.0,1.0,3.0,Westminster,Private room in guesthouse,Private room,109.83,88.33
+51.5286885,-0.1199362,2,1.0,1.0,1.0,2.0,Camden,Private room in rental unit,Private room,118.89,131.5
+51.401772,-0.083509,1,2.0,1.0,1.0,1.0,Croydon,Private room in home,Private room,58.79,38.0
+51.49381873183694,-0.1704885810613632,6,2.0,3.0,4.0,3.0,Kensington and Chelsea,Entire home,Entire home/apt,562.82,358.0
+51.49067949550033,-0.2249824010255896,4,1.0,1.0,2.0,1.0,Hammersmith and Fulham,Entire rental unit,Entire home/apt,183.82,166.0
+51.5287,-0.12091,4,1.0,1.0,2.0,1.0,Camden,Private room in rental unit,Private room,115.95,85.0
+51.46958022758327,-0.0569010525941848,4,1.0,1.0,2.0,1.0,Southwark,Entire rental unit,Entire home/apt,154.27,91.0
+51.518792929686605,-0.1675567456029881,6,1.0,1.0,1.0,1.0,Westminster,Entire rental unit,Entire home/apt,237.86,153.0
+51.45171939999999,-0.2168662,2,1.0,1.0,1.0,5.0,Wandsworth,Entire rental unit,Entire home/apt,153.67,125.6
+51.45859547429603,0.0796561138632003,2,1.0,1.0,1.0,3.0,Bexley,Private room in rental unit,Private room,73.25,80.0
+51.59317882321199,-0.02654280513525,1,1.0,1.0,1.0,1.0,Waltham Forest,Private room in home,Private room,70.43,68.0
+51.47248,-0.16659,10,2.5,4.0,5.0,2.0,Wandsworth,Entire townhouse,Entire home/apt,377.79,854.67
+51.510593190577175,-0.0404910466706517,2,1.0,1.0,1.0,6.0,Tower Hamlets,Private room in rental unit,Private room,76.54,58.63
+51.47138872732634,-0.2058340238037037,2,1.0,1.0,1.0,5.0,Hammersmith and Fulham,Entire rental unit,Entire home/apt,195.66,174.6
+51.3715,-0.091,1,1.0,1.0,1.0,5.0,Croydon,Private room in rental unit,Private room,61.49,45.8
+51.51572,-0.18566,2,1.0,1.0,1.0,3.0,Westminster,Entire rental unit,Entire home/apt,215.6,164.33
+51.50333639717564,-0.2447297165446935,2,1.0,1.0,1.0,2.0,Hammersmith and Fulham,Entire serviced apartment,Entire home/apt,157.48,114.5
+51.4958895,-0.1649135,6,0.5,0.0,3.0,1.0,Kensington and Chelsea,Entire rental unit,Entire home/apt,328.97,617.0
+51.49597,-0.09717,3,1.0,1.0,1.0,1.0,Southwark,Private room in condo,Private room,96.02,63.0
+51.53569662500973,-0.0697276680707914,2,1.0,1.0,1.0,2.0,Hackney,Private room in home,Private room,88.81,58.5
+51.4979,-0.13394,7,2.0,2.0,4.0,1.0,Westminster,Entire rental unit,Entire home/apt,446.29,295.0
+51.47667759103351,-0.1674494095400379,5,1.0,3.0,2.0,1.0,Wandsworth,Entire rental unit,Entire home/apt,260.65,236.45
+51.53179313955116,-0.2054754475665761,1,1.0,1.0,1.0,3.0,Westminster,Private room in rental unit,Private room,85.95,68.8
+51.4174976306822,-0.1339334204336354,1,2.5,1.0,1.0,5.0,Lambeth,Private room in home,Private room,51.84,37.8
+51.40909366268156,-0.0337693105180059,2,1.0,1.0,1.0,1.0,Bromley,Private room in rental unit,Private room,67.09,72.08
+51.47637852398952,-0.2109419927000999,3,1.0,2.0,2.0,1.0,Hammersmith and Fulham,Entire condo,Entire home/apt,202.27,360.0
+51.4951291,-0.1783762,2,1.0,1.0,0.0,1.0,Kensington and Chelsea,Room in hotel,Private room,205.05,319.0
+51.51986062797824,-0.1686999436679616,7,2.0,4.0,4.0,1.0,Westminster,Entire rental unit,Entire home/apt,442.57,410.0
+51.60442,-0.1949,2,1.0,0.0,1.0,2.0,Barnet,Entire rental unit,Entire home/apt,142.69,131.5
+51.47129440307617,-0.1732089966535568,4,2.0,2.0,2.0,3.0,Wandsworth,Entire rental unit,Entire home/apt,270.4,207.73
+51.48181,-0.17897,2,1.0,1.0,1.0,1.0,Kensington and Chelsea,Private room in guest suite,Private room,117.42,126.0
+51.49341,-0.09286,4,1.0,2.0,2.0,2.0,Southwark,Entire rental unit,Entire home/apt,231.75,137.0
+51.51298,-0.1333,4,1.0,1.0,1.0,1.0,Westminster,Entire rental unit,Entire home/apt,233.03,797.0
+51.5659633,0.0592263,10,8.0,10.0,10.0,1.0,Redbridge,Private room in home,Private room,171.34,172.0
+51.53078,-0.1443,5,2.0,2.0,3.0,4.0,Camden,Entire rental unit,Entire home/apt,349.93,283.5
+51.60243,-0.09587,4,1.0,1.0,1.0,7.0,Haringey,Entire rental unit,Entire home/apt,140.48,121.24
+51.59948,-0.08741,4,1.0,2.0,2.0,4.0,Haringey,Entire home,Entire home/apt,214.88,194.0
+51.57722692347368,-0.0120788984975478,2,1.0,1.0,1.0,3.0,Waltham Forest,Private room in home,Private room,79.15,146.67
+51.50720003771544,-0.1462367703706174,3,1.0,1.0,2.0,2.0,Westminster,Entire rental unit,Entire home/apt,257.7,258.5
+51.50796,0.01527,4,2.0,2.0,2.0,2.0,Newham,Entire rental unit,Entire home/apt,221.02,224.5
+51.61075,-0.41683,4,1.0,1.0,2.0,1.0,Hillingdon,Entire rental unit,Entire home/apt,140.17,104.88
+51.5167502,-0.0688638,2,1.0,1.0,1.0,1.0,Tower Hamlets,Private room in rental unit,Private room,103.3,45.0
+51.46340589418557,-0.2647521465633849,2,1.0,1.0,0.0,1.0,Richmond upon Thames,Private room in rental unit,Private room,105.98,136.94
+51.4157,-0.28689,2,1.0,1.0,1.0,2.0,Kingston upon Thames,Entire rental unit,Entire home/apt,158.77,223.0
+51.46450858582118,-0.1029581409050997,2,1.0,1.0,1.0,1.0,Lambeth,Entire home,Entire home/apt,119.7,80.0
+51.54586219999999,0.0064473,6,2.0,2.0,3.0,2.0,Newham,Entire rental unit,Entire home/apt,224.88,152.5
+51.53778157426561,-0.2233870484203059,9,4.0,4.0,4.0,3.0,Brent,Entire home,Entire home/apt,729.7,536.67
+51.57374509566933,-0.196880067366306,2,1.0,1.0,1.0,1.0,Barnet,Entire rental unit,Entire home/apt,101.75,121.0
+51.575658531351806,0.0442299875156547,9,1.0,2.0,0.0,1.0,Redbridge,Entire home,Entire home/apt,263.75,93.0
+51.46806,-0.35992,2,1.0,1.0,1.0,2.0,Hounslow,Entire condo,Entire home/apt,129.65,118.0
+51.507648,-0.125439,4,1.5,2.0,2.0,3.0,Westminster,Entire rental unit,Entire home/apt,442.23,580.33
+51.4900511,-0.2072842,6,1.0,2.0,3.0,1.0,Hammersmith and Fulham,Entire condo,Entire home/apt,338.87,312.5
+51.55666,0.0868,1,1.0,1.0,1.0,1.0,Redbridge,Private room in home,Private room,48.07,54.0
+51.45982,-0.03764,2,1.5,1.0,1.0,2.0,Lewisham,Private room in townhouse,Private room,76.49,79.0
+51.56218,0.07461,5,1.0,3.0,3.0,7.0,Redbridge,Entire home,Entire home/apt,194.88,150.0
+51.482859368635616,-0.0602709264679076,1,1.0,0.0,1.0,3.0,Southwark,Private room in rental unit,Private room,188.34,205.67
+51.48597059999999,-0.2113069,2,1.0,1.0,1.0,2.0,Hammersmith and Fulham,Entire condo,Entire home/apt,145.3,231.0
+51.53815,-0.18455,8,1.0,1.0,3.0,1.0,Camden,Entire rental unit,Entire home/apt,228.49,189.5
+51.4251886,-0.0449721,2,0.5,1.0,1.0,1.0,Lewisham,Entire rental unit,Entire home/apt,117.14,113.0
+51.52926962931209,-0.0973196024142175,2,1.0,1.0,1.0,2.0,Islington,Entire rental unit,Entire home/apt,188.53,200.0
+51.36742,-0.198,1,1.0,1.0,1.0,2.0,Sutton,Private room in home,Private room,58.94,37.0
+51.51739757883649,0.0129532719033269,4,1.0,1.0,2.0,3.0,Newham,Entire rental unit,Entire home/apt,176.06,147.0
+51.386219094885256,-0.3004825037048375,2,1.0,1.0,2.0,2.0,Kingston upon Thames,Private room in home,Private room,92.04,79.88
+51.5696252654266,-0.0963750891695894,2,1.0,1.0,1.0,4.0,Hackney,Private room in home,Private room,76.34,72.0
+51.48909378051758,-0.1350400000810623,4,1.0,1.0,2.0,1.0,Westminster,Entire rental unit,Entire home/apt,238.83,135.0
+51.57657594876668,-0.205198854743136,1,1.0,1.0,1.0,1.0,Barnet,Room in hotel,Private room,85.14,70.0
+51.54886,-0.0077,2,1.5,1.0,1.0,1.0,Newham,Entire condo,Entire home/apt,131.41,263.0
+51.5116233,-0.1268569,6,2.5,3.0,3.0,2.0,Westminster,Entire serviced apartment,Entire home/apt,619.91,809.5
+51.5180136,-0.1259877,4,1.0,1.0,2.0,1.0,Camden,Entire rental unit,Entire home/apt,194.64,267.0
+51.4704225394468,0.1073686116393934,1,1.0,1.0,0.0,3.0,Bexley,Private room in home,Private room,52.58,55.33
+51.51567723854306,-0.0665612966852977,5,1.0,2.0,3.0,1.0,Tower Hamlets,Entire rental unit,Entire home/apt,208.84,155.0
+51.50972,0.11894,1,1.0,1.0,1.0,1.0,Greenwich,Private room in rental unit,Private room,79.24,86.0
+51.56807,0.00212,1,1.0,1.0,1.0,5.0,Waltham Forest,Private room in home,Private room,57.79,40.2
+51.53568,-0.20565,2,1.0,1.0,1.0,1.0,Brent,Private room in home,Private room,93.02,194.0
+51.51503,-0.17429,2,1.0,1.0,1.0,1.0,Westminster,Room in hotel,Private room,125.43,124.17
+51.47656,0.04383,2,1.0,1.0,1.0,1.0,Greenwich,Private room in rental unit,Private room,75.45,107.0
+51.51192,-0.13197,6,1.0,1.0,3.0,1.0,Westminster,Entire rental unit,Entire home/apt,343.01,169.0
+51.39282514057897,-0.2018618016791215,2,2.0,1.0,1.0,1.0,Merton,Private room in rental unit,Private room,89.76,58.0
+51.59069783633051,0.0330378525395414,1,3.0,1.0,1.0,3.0,Redbridge,Private room in home,Private room,65.38,47.67
+51.48864156491824,-0.1914025924609204,5,2.5,2.0,5.0,1.0,Kensington and Chelsea,Entire rental unit,Entire home/apt,333.25,243.25
+51.51448250000001,-0.1771606,2,1.0,1.0,1.0,1.0,Westminster,Entire serviced apartment,Entire home/apt,139.05,154.08
+51.44806,-0.21725,2,1.0,1.0,1.0,1.0,Wandsworth,Private room in home,Private room,111.27,97.0
+51.4884,-0.12218,1,1.0,1.0,1.0,2.0,Lambeth,Private room in rental unit,Private room,65.94,89.5
+51.49397,-0.09844,4,1.0,1.0,3.0,3.0,Southwark,Entire condo,Entire home/apt,202.92,147.33
+51.52367417945013,-0.1592870148522362,5,2.0,2.0,3.0,5.0,Westminster,Entire rental unit,Entire home/apt,376.11,414.2
+51.51394,-0.13789,5,1.0,1.0,2.0,2.0,Westminster,Entire condo,Entire home/apt,319.87,309.83
+51.5134775,-0.1857803,6,2.0,2.0,3.0,2.0,Westminster,Entire rental unit,Entire home/apt,484.41,348.0
+51.5504682,-0.0864369,1,0.5,1.0,1.0,1.0,Islington,Private room in rental unit,Private room,64.83,183.0
+51.54406272375255,-0.1234956085681915,3,1.0,0.0,2.0,3.0,Islington,Entire rental unit,Entire home/apt,133.5,97.8
+51.54295,-0.13805,8,1.0,1.0,2.0,1.0,Camden,Entire rental unit,Entire home/apt,276.46,412.0
+51.54264,-0.17469,1,1.0,1.0,1.0,1.0,Camden,Private room in rental unit,Private room,66.0,125.0
+51.56948185118432,0.0021277830712115,2,1.5,1.0,1.0,2.0,Waltham Forest,Private room in rental unit,Private room,80.06,66.5
+51.47902003977874,-0.1230399683117866,3,1.0,1.0,2.0,1.0,Lambeth,Private room in home,Private room,83.53,110.0
+51.48464338302904,-0.3242475539445877,6,1.0,2.0,3.0,1.0,Hounslow,Entire rental unit,Entire home/apt,183.77,208.8
+51.58766137999292,-0.0402076542377471,2,1.5,1.0,1.0,2.0,Waltham Forest,Private room in bed and breakfast,Private room,73.93,80.46
+51.52594,-0.20431,5,1.0,2.0,2.0,5.0,Westminster,Entire condo,Entire home/apt,274.24,225.4
+51.49291,-0.1879,6,1.0,2.0,4.0,2.0,Kensington and Chelsea,Entire rental unit,Entire home/apt,274.37,372.67
+51.49046,-0.243,7,2.5,4.0,3.0,1.0,Hammersmith and Fulham,Entire home,Entire home/apt,428.86,467.0
+51.50014967033293,-0.1353951468157664,2,1.0,1.0,1.0,1.0,Westminster,Entire rental unit,Entire home/apt,388.65,706.0
+51.5977931522878,-0.0764687503933325,2,1.0,,1.0,1.0,Haringey,Shared room in home,Shared room,63.94,21.68
+51.48803,-0.10509,2,1.5,1.0,1.0,1.0,Southwark,Private room in bed and breakfast,Private room,88.96,177.0
+51.451105259240265,-0.0665201246738433,2,1.0,1.0,1.0,1.0,Southwark,Entire cabin,Entire home/apt,127.01,148.92
+51.5505641,-0.232299,5,1.0,2.0,3.0,1.0,Brent,Entire rental unit,Entire home/apt,167.89,195.14
+51.48775,-0.27161,4,2.0,2.0,2.0,2.0,Hounslow,Entire rental unit,Entire home/apt,289.92,256.2
+51.49165,-0.19501,4,2.5,2.0,2.0,2.0,Kensington and Chelsea,Entire rental unit,Entire home/apt,326.04,360.0
+51.52078568427342,-0.2066880204181768,5,1.5,2.0,2.0,1.0,Kensington and Chelsea,Entire rental unit,Entire home/apt,232.46,342.5
+51.51714,-0.07532,6,2.0,2.0,3.0,2.0,Tower Hamlets,Entire rental unit,Entire home/apt,274.8,224.5
+51.50021502208887,-0.0212286785244941,6,1.0,2.0,4.0,1.0,Tower Hamlets,Entire rental unit,Entire home/apt,174.33,246.5
+51.49912,-0.06997,2,1.0,1.0,1.0,2.0,Southwark,Private room in rental unit,Private room,108.0,91.5
+51.406110588485454,-0.1958252792788339,2,1.0,1.0,1.0,1.0,Merton,Private room in home,Private room,82.58,63.0
+51.48235,-0.14752,1,1.0,1.0,1.0,2.0,Wandsworth,Private room in rental unit,Private room,70.85,245.5
+51.519477055931645,-0.0983327268371323,2,1.0,1.0,1.0,1.0,City of London,Private room in rental unit,Private room,113.44,82.0
+51.52978,-0.12371,5,1.0,1.0,3.0,1.0,Camden,Private room in condo,Private room,97.01,220.0
+51.56065646664454,0.0652842261810171,9,2.0,5.0,6.0,3.0,Redbridge,Entire home,Entire home/apt,309.22,347.0
+51.45606,-0.16779,1,1.0,1.0,1.0,3.0,Wandsworth,Private room in rental unit,Private room,57.66,68.67
+51.63838880942489,-0.1373767107725143,1,0.5,1.0,1.0,2.0,Enfield,Private room in rental unit,Private room,64.41,57.06
+51.5126,-0.19233,2,1.0,1.0,1.0,1.0,Westminster,Entire rental unit,Entire home/apt,164.4,104.0
+51.39268,-0.29949,6,2.5,4.0,4.0,5.0,Kingston upon Thames,Entire home,Entire home/apt,311.38,410.86
+51.5286,-0.19229,2,1.5,1.0,1.0,2.0,Westminster,Private room in condo,Private room,85.16,120.67
+51.51237,-0.13325,6,2.0,3.0,3.0,2.0,Westminster,Entire serviced apartment,Entire home/apt,552.88,840.0
+51.51216,-0.19167,6,2.0,2.0,3.0,1.0,Westminster,Entire rental unit,Entire home/apt,392.32,423.0
+51.51398,-0.06476,4,1.0,1.0,2.0,1.0,Tower Hamlets,Entire rental unit,Entire home/apt,124.24,154.0
+51.62308366565564,-0.2583513014525057,3,1.0,1.0,3.0,1.0,Barnet,Private room in guesthouse,Private room,88.93,108.0
+51.5016,-0.08117,2,1.5,1.0,1.0,5.0,Southwark,Private room in condo,Private room,120.5,55.8
+51.537152725351305,-0.1374021917581558,2,1.0,1.0,1.0,2.0,Camden,Entire rental unit,Entire home/apt,218.23,137.0
+51.4535971,-0.2108877,2,1.0,1.0,1.0,1.0,Wandsworth,Entire rental unit,Entire home/apt,169.6,297.0
+51.4950799,-0.1327238,6,1.0,2.0,3.0,1.0,Westminster,Entire condo,Entire home/apt,312.02,264.1
+51.46769,-0.039886,4,2.0,2.0,3.0,3.0,Lewisham,Entire rental unit,Entire home/apt,193.85,175.0
+51.453577698479656,0.094296182495106,1,2.0,1.0,0.0,1.0,Bexley,Private room in home,Private room,52.6,48.0
+51.51464,-0.30321,3,1.0,1.0,2.0,2.0,Ealing,Entire rental unit,Entire home/apt,151.39,106.2
+51.473328,-0.183576,5,1.0,1.0,4.0,7.0,Hammersmith and Fulham,Entire condo,Entire home/apt,213.41,296.29
+51.53652,-0.09264,4,1.0,1.0,1.0,1.0,Islington,Room in boutique hotel,Private room,116.6,110.0
+51.503719,-0.108167,4,1.0,2.0,2.0,3.0,Lambeth,Entire condo,Entire home/apt,283.11,321.0
+51.4922982,-0.1657063,6,2.0,3.0,3.0,3.0,Kensington and Chelsea,Entire rental unit,Entire home/apt,591.9,302.33
+51.42554,-0.13298,1,1.0,1.0,1.0,1.0,Lambeth,Private room in townhouse,Private room,78.73,39.94
+51.46252459999999,-0.2161326,4,1.0,2.0,1.0,1.0,Wandsworth,Entire rental unit,Entire home/apt,243.71,283.0
+51.55542,0.00667,4,1.5,2.0,3.0,6.0,Waltham Forest,Entire home,Entire home/apt,201.36,180.83
+51.54638,-0.22725,6,1.0,1.0,3.0,2.0,Brent,Private room in townhouse,Private room,146.02,117.5
+51.54047,-0.19234,2,1.0,1.0,1.0,1.0,Camden,Private room in rental unit,Private room,96.34,61.0
+51.46716,-0.12672,6,2.0,3.0,3.0,3.0,Lambeth,Entire home,Entire home/apt,393.49,417.0
+51.44898,-0.18015,2,1.0,1.0,1.0,1.0,Wandsworth,Private room in home,Private room,107.38,102.0
+51.54548,-0.06505,2,1.0,1.0,1.0,2.0,Hackney,Entire vacation home,Entire home/apt,195.03,214.0
+51.50342312110474,-0.3351941883257787,5,1.0,2.0,3.0,2.0,Ealing,Entire rental unit,Entire home/apt,145.8,200.0
+51.52558,-0.16177,3,1.0,1.0,2.0,2.0,Westminster,Entire condo,Entire home/apt,209.62,214.54
+51.4946463,-0.1612869,3,1.0,1.0,1.0,3.0,Kensington and Chelsea,Entire rental unit,Entire home/apt,295.52,493.67
+51.549305432691625,-0.2195934054083552,4,1.0,1.0,2.0,2.0,Brent,Entire rental unit,Entire home/apt,153.84,136.5
+51.49343,-0.19883,3,1.0,2.0,2.0,2.0,Kensington and Chelsea,Entire rental unit,Entire home/apt,261.63,210.0
+51.52166,-0.08662,2,1.0,1.0,1.0,2.0,Islington,Private room in condo,Private room,94.56,151.5
+51.5067988,-0.2303418,2,1.0,1.0,1.0,3.0,Hammersmith and Fulham,Entire rental unit,Entire home/apt,126.6,122.67
+51.49131429060197,-0.1663574512915842,1,1.0,0.0,1.0,3.0,Kensington and Chelsea,Entire rental unit,Entire home/apt,106.71,120.0
+51.5142823,-0.174866,2,1.0,1.0,1.0,1.0,Westminster,Room in hotel,Private room,112.87,109.0
+51.5730712,-0.0687533999999999,6,2.0,3.0,4.0,2.0,Hackney,Entire condo,Entire home/apt,318.64,303.67
+51.52767,-0.35629,1,1.0,1.0,1.0,2.0,Ealing,Private room in rental unit,Private room,55.13,74.5
+51.52739,-0.33518,2,1.0,1.0,1.0,5.0,Ealing,Private room in home,Private room,67.67,67.4
+51.51211379999999,-0.1542176,2,1.0,1.0,1.0,1.0,Westminster,Entire serviced apartment,Entire home/apt,300.49,258.4
+51.5882407,-0.1997976,6,2.0,3.0,3.0,1.0,Barnet,Entire condo,Entire home/apt,228.39,260.5
+51.40542,-0.04489,2,1.0,1.0,1.0,1.0,Bromley,Private room in home,Private room,70.17,172.0
+51.4925103,-0.2008422,4,1.0,0.0,2.0,5.0,Kensington and Chelsea,Entire rental unit,Entire home/apt,156.63,129.8
+51.54993,-0.19216,2,1.0,0.0,0.0,3.0,Camden,Entire rental unit,Entire home/apt,135.89,133.67
+51.48962,-0.13916,5,2.0,2.0,3.0,2.0,Westminster,Entire rental unit,Entire home/apt,428.08,532.0
+51.43142,-0.13026,1,1.0,1.0,1.0,3.0,Lambeth,Private room in guest suite,Private room,70.08,44.0
+51.57793278730312,0.0265404790541223,4,1.0,2.0,2.0,2.0,Redbridge,Entire rental unit,Entire home/apt,197.21,225.96
+51.559253,-0.278158,2,1.0,1.0,1.0,1.0,Brent,Entire rental unit,Entire home/apt,114.96,162.8
+51.60714,-0.41708,2,1.0,1.0,1.0,4.0,Hillingdon,Entire rental unit,Entire home/apt,114.79,85.75
+51.56101949495092,-0.093386416368927,4,1.0,2.0,2.0,3.0,Hackney,Entire condo,Entire home/apt,230.55,187.4
+51.42453577591848,-0.1097991311464078,2,1.0,1.0,2.0,1.0,Lambeth,Private room in rental unit,Private room,79.13,113.0
+51.5121304,0.0056416,2,1.0,1.0,1.0,1.0,Tower Hamlets,Entire condo,Entire home/apt,184.83,343.0
+51.5005751,-0.1877297,4,2.5,2.0,2.0,2.0,Kensington and Chelsea,Entire rental unit,Entire home/apt,557.37,647.0
+51.48133,-0.43228,5,1.0,1.0,3.0,7.0,Hillingdon,Entire condo,Entire home/apt,142.98,96.86
+51.52854,-0.12519,10,2.0,3.0,0.0,1.0,Camden,Entire rental unit,Entire home/apt,408.83,280.0
+51.58687,-0.19971,1,1.0,1.0,1.0,2.0,Barnet,Private room in home,Private room,58.18,66.5
+51.43695,-0.201,2,1.0,1.0,1.0,2.0,Merton,Private room in home,Private room,127.03,140.0
+51.49419784545898,-0.190880000591278,2,1.0,1.0,1.0,3.0,Kensington and Chelsea,Entire rental unit,Entire home/apt,221.45,129.0
+51.54961,-0.19171,4,1.0,1.0,4.0,1.0,Camden,Private room in guesthouse,Private room,118.32,103.0
+51.46825377062066,-0.0166286900639534,2,1.0,1.0,1.0,3.0,Lewisham,Entire rental unit,Entire home/apt,125.65,130.47
+51.51908906230452,-0.1621026128016811,2,1.0,0.0,1.0,2.0,Westminster,Entire rental unit,Entire home/apt,203.99,131.49
+51.56823341227879,-0.0301522193306861,3,1.0,1.0,1.0,4.0,Waltham Forest,Entire home,Entire home/apt,124.94,111.5
+51.38915,-0.2171,7,2.0,3.0,4.0,2.0,Merton,Entire home,Entire home/apt,351.27,166.38
+51.65242809999999,-0.0800873,1,1.0,1.0,1.0,1.0,Enfield,Entire condo,Entire home/apt,207.71,97.0
+51.488232489031205,-0.1454953027772711,4,2.0,2.0,2.0,3.0,Westminster,Entire home,Entire home/apt,483.95,582.0
+51.45295944663388,-0.0703268387828305,4,1.0,2.0,2.0,3.0,Southwark,Entire home,Entire home/apt,202.24,224.67
+51.54182239906152,-0.1678055298988303,8,2.0,2.0,4.0,1.0,Camden,Entire rental unit,Entire home/apt,363.23,231.9
+51.493218384500665,-0.1665411637834353,4,1.0,1.0,2.0,3.0,Kensington and Chelsea,Entire rental unit,Entire home/apt,231.19,241.0
+51.49864,-0.22196,3,1.0,1.0,2.0,1.0,Hammersmith and Fulham,Entire rental unit,Entire home/apt,160.51,101.9
+51.55062530257233,-0.1552988422627439,1,1.0,1.0,1.0,4.0,Camden,Private room in rental unit,Private room,69.46,139.0
+51.5320995,-0.2326578,1,1.0,1.0,1.0,1.0,Brent,Entire rental unit,Entire home/apt,100.71,62.5
+51.52725810779276,-0.4603810608386993,1,1.0,1.0,1.0,1.0,Hillingdon,Private room in rental unit,Private room,60.02,82.0
+51.43026,-0.0915,2,1.0,1.0,1.0,5.0,Lambeth,Private room in bed and breakfast,Private room,85.67,91.4
+51.51872489208996,-0.1231332453844045,4,1.0,1.0,3.0,2.0,Camden,Entire condo,Entire home/apt,195.12,253.0
+51.53944,-0.14869,3,1.5,1.0,2.0,1.0,Camden,Private room in rental unit,Private room,85.99,112.0
+51.51630514360883,-0.1383327690351515,5,2.5,2.0,2.0,2.0,Westminster,Entire rental unit,Entire home/apt,429.92,427.7
+51.5153511,-0.0255557,2,1.0,1.0,1.0,1.0,Tower Hamlets,Private room in rental unit,Private room,87.44,136.94
+51.47026150306624,-0.1145541295409202,2,2.0,2.0,2.0,1.0,Lambeth,Entire rental unit,Entire home/apt,205.62,255.62
+51.51792,-0.07417,2,1.0,1.0,1.0,2.0,Tower Hamlets,Entire rental unit,Entire home/apt,161.28,250.0
+51.4953438,-0.1307637,6,2.0,2.0,4.0,1.0,Westminster,Entire condo,Entire home/apt,469.34,723.0
+51.4810643,-0.0370748,7,2.5,4.0,4.0,3.0,Lewisham,Entire rental unit,Entire home/apt,322.16,283.33
+51.52234186535764,-0.0165643256145181,2,2.0,1.0,1.0,3.0,Tower Hamlets,Private room in home,Private room,60.56,35.67
+51.520382454298826,-0.1780826409290267,1,1.0,1.0,1.0,1.0,Westminster,Private room in rental unit,Private room,94.95,360.0
+51.51359,-0.12083,6,2.0,3.0,3.0,1.0,Westminster,Entire rental unit,Entire home/apt,534.84,543.0
+51.49489,-0.04374,8,1.5,4.0,5.0,1.0,Southwark,Entire townhouse,Entire home/apt,317.45,690.0
+51.55952453613281,-0.1342550069093704,2,1.0,1.0,1.0,1.0,Islington,Entire rental unit,Entire home/apt,113.1,201.0
+51.588778108564064,-0.220667126462965,2,1.0,1.0,1.0,2.0,Barnet,Entire home,Entire home/apt,102.16,85.02
+51.51162,-0.06455,4,1.0,2.0,2.0,6.0,Tower Hamlets,Entire rental unit,Entire home/apt,186.84,246.67
+51.47630125886109,-0.0129077956080436,2,1.0,0.0,1.0,1.0,Greenwich,Entire condo,Entire home/apt,141.05,98.33
+51.51369,0.04942,5,1.0,2.0,4.0,3.0,Newham,Entire rental unit,Entire home/apt,171.25,159.0
+51.561755739924,-0.2803526607832036,4,1.0,1.0,2.0,1.0,Brent,Entire rental unit,Entire home/apt,114.99,107.5
+51.54864,-0.47924,3,1.0,1.0,1.0,1.0,Hillingdon,Entire condo,Entire home/apt,159.92,115.26
+51.56304803780457,-0.196249564775368,6,2.0,3.0,3.0,2.0,Barnet,Entire rental unit,Entire home/apt,270.65,313.0
+51.47939,-0.18099,2,1.0,1.0,1.0,1.0,Kensington and Chelsea,Private room in rental unit,Private room,113.63,145.0
+51.53063,0.02255,4,1.0,1.0,2.0,3.0,Newham,Private room in condo,Private room,99.45,122.03
+51.542506,-0.0920762,4,1.0,2.0,2.0,3.0,Islington,Entire condo,Entire home/apt,319.17,210.67
+51.53701579733822,-0.1356182630242619,3,1.0,1.0,1.0,1.0,Camden,Private room in rental unit,Private room,86.85,108.0
+51.5316,-0.09968,3,1.0,1.0,1.0,1.0,Islington,Entire rental unit,Entire home/apt,161.04,112.33
+51.50364,-0.31458,9,2.0,3.0,6.0,3.0,Ealing,Entire rental unit,Entire home/apt,329.11,215.0
+51.46363,-0.03619,2,1.0,1.0,1.0,2.0,Lewisham,Private room in home,Private room,65.36,91.0
+51.59165,-0.34526,1,1.0,1.0,1.0,7.0,Harrow,Private room in rental unit,Private room,55.29,43.0
+51.45753,-0.00628,1,1.5,1.0,1.0,4.0,Lewisham,Private room in home,Private room,59.95,110.0
+51.44864,-0.17892,8,3.5,4.0,4.0,4.0,Wandsworth,Entire home,Entire home/apt,558.72,413.75
+51.51494532667254,-0.3021894125479595,2,1.0,1.0,1.0,1.0,Ealing,Entire rental unit,Entire home/apt,129.7,120.0
+51.48016879999999,-0.1845954,5,1.0,2.0,4.0,2.0,Kensington and Chelsea,Entire condo,Entire home/apt,265.67,428.0
+51.5156935,-0.1328542,6,3.0,3.0,3.0,2.0,Westminster,Entire rental unit,Entire home/apt,589.43,1017.5
+51.5228,-0.20719,1,2.0,0.0,1.0,3.0,Kensington and Chelsea,Private room in rental unit,Private room,77.67,65.0
+51.54969,-0.19311,2,1.0,1.0,1.0,1.0,Camden,Private room in guesthouse,Private room,111.2,69.0
+51.46397,-0.26541,2,1.0,0.0,1.0,2.0,Richmond upon Thames,Private room in rental unit,Private room,116.51,100.0
+51.51425,-0.18111,6,1.0,2.0,2.0,2.0,Westminster,Entire serviced apartment,Entire home/apt,288.77,406.0
+51.41414412198761,-0.3747881514009321,8,1.0,3.0,4.0,1.0,Richmond upon Thames,Entire cottage,Entire home/apt,225.03,277.0
+51.64731,-0.04205,2,1.0,0.0,1.0,3.0,Enfield,Entire rental unit,Entire home/apt,214.94,87.33
+51.5295003863604,-0.1178173720836639,4,1.0,2.0,2.0,1.0,Camden,Entire rental unit,Entire home/apt,227.36,168.0
+51.49344,0.06553,4,2.5,2.0,2.0,3.0,Greenwich,Entire condo,Entire home/apt,256.04,570.67
+51.56661,-0.26175,4,1.0,1.0,3.0,1.0,Brent,Private room in home,Private room,90.58,106.0
+51.48709,-0.18877,6,1.5,2.0,2.0,1.0,Kensington and Chelsea,Entire rental unit,Entire home/apt,290.96,410.0
+51.4981227,-0.207113,4,2.0,1.0,2.0,2.0,Kensington and Chelsea,Entire home,Entire home/apt,298.61,168.37
+51.5121,-0.15483,5,2.0,2.0,2.0,2.0,Westminster,Entire rental unit,Entire home/apt,563.91,409.0
+51.3306,-0.12622,5,1.0,3.0,5.0,1.0,Croydon,Entire rental unit,Entire home/apt,168.89,206.4
+51.457673049667314,-0.1618880814274934,4,1.0,2.0,2.0,7.0,Wandsworth,Entire rental unit,Entire home/apt,248.15,329.64
+51.48041,-0.22307,5,1.5,3.0,3.0,1.0,Hammersmith and Fulham,Entire home,Entire home/apt,273.21,248.0
+51.49216336722076,-0.1321919960471121,5,1.0,1.0,2.0,2.0,Westminster,Entire rental unit,Entire home/apt,237.48,191.7
+51.51112582233839,-0.1257250700531911,4,1.0,1.0,2.0,3.0,Westminster,Entire condo,Entire home/apt,309.87,213.02
+51.50746383528558,-0.1357263308019163,3,1.0,1.0,2.0,2.0,Westminster,Entire rental unit,Entire home/apt,260.1,251.0
+51.5335756352062,-0.0399414449930191,4,1.0,2.0,2.0,1.0,Tower Hamlets,Entire rental unit,Entire home/apt,180.98,525.0
+51.67045,-0.16051,2,1.0,1.0,1.0,1.0,Enfield,Entire rental unit,Entire home/apt,212.52,200.8
+51.53067,-0.07231,2,1.0,0.0,1.0,4.0,Tower Hamlets,Entire rental unit,Entire home/apt,154.47,103.25
+51.53477,-0.17708,4,2.0,2.0,2.0,3.0,Westminster,Entire home,Entire home/apt,441.94,272.67
+51.508513,0.018772,6,2.0,3.0,3.0,2.0,Newham,Entire rental unit,Entire home/apt,272.88,241.9
+51.49653,-0.13407,2,1.0,1.0,1.0,1.0,Westminster,Entire rental unit,Entire home/apt,300.62,272.7
+51.44274509818855,-0.199652574956417,7,2.5,4.0,4.0,3.0,Wandsworth,Entire home,Entire home/apt,389.35,406.67
+51.62071,-0.13727,5,1.0,1.0,3.0,3.0,Barnet,Entire rental unit,Entire home/apt,175.25,165.67
+51.52924,0.02649,2,1.5,1.0,1.0,1.0,Newham,Private room in home,Private room,72.42,55.0
+51.48657,-0.20329,4,1.0,1.0,1.0,3.0,Hammersmith and Fulham,Entire condo,Entire home/apt,213.38,154.44
+51.46974,-0.36733,2,1.0,1.0,1.0,1.0,Hounslow,Private room in bed and breakfast,Private room,72.35,200.0
+51.46815,-0.18485,5,2.0,2.0,3.0,2.0,Hammersmith and Fulham,Entire rental unit,Entire home/apt,265.15,186.0
+51.51842347587809,-0.1971676733719486,2,1.0,1.0,1.0,2.0,Westminster,Entire rental unit,Entire home/apt,143.53,229.5
+51.51311521663662,-0.0288736447691917,1,1.0,1.0,1.0,3.0,Tower Hamlets,Private room in rental unit,Private room,59.52,54.8
+51.50416,-0.21614,3,1.5,1.0,2.0,2.0,Kensington and Chelsea,Entire rental unit,Entire home/apt,242.36,175.0
+51.52022,-0.14353,4,1.0,1.0,3.0,1.0,Westminster,Entire rental unit,Entire home/apt,256.3,168.0
+51.52145151153976,-0.1395802337078951,3,1.0,1.0,1.0,1.0,Camden,Entire rental unit,Entire home/apt,211.17,330.94
+51.56102,-0.00567,2,1.0,1.0,1.0,1.0,Waltham Forest,Entire rental unit,Entire home/apt,122.1,148.0
+51.43034,-0.25976,6,6.5,5.0,6.0,3.0,Kingston upon Thames,Entire home,Entire home/apt,455.8,493.67
+51.44641,-0.20146,1,1.0,1.0,1.0,1.0,Wandsworth,Private room in home,Private room,69.71,86.0
+51.50261814313215,-0.2151380850122607,4,1.0,1.0,2.0,1.0,Kensington and Chelsea,Entire condo,Entire home/apt,280.75,118.0
+51.51135,-0.05367,4,1.0,2.0,2.0,1.0,Tower Hamlets,Entire rental unit,Entire home/apt,148.51,184.0
+51.5097603,-0.2652701,2,1.0,1.0,1.0,2.0,Ealing,Shared room in guesthouse,Shared room,48.17,190.5
+51.539044387719066,-0.1386457334309346,4,1.0,1.0,2.0,2.0,Camden,Entire rental unit,Entire home/apt,230.77,158.33
+51.45931,-0.17482,4,1.5,2.0,2.0,7.0,Wandsworth,Entire rental unit,Entire home/apt,252.23,251.14
+51.496202307104205,-0.1830957613769479,3,1.0,1.0,2.0,2.0,Kensington and Chelsea,Entire rental unit,Entire home/apt,263.7,185.0
+51.5602701387707,-0.1953729066307882,6,2.5,4.0,5.0,3.0,Camden,Entire home,Entire home/apt,419.0,685.0
+51.53678,-0.06855,4,1.0,1.0,1.0,2.0,Hackney,Private room in home,Private room,114.12,61.5
+51.50939,0.01848,2,1.0,1.0,1.0,1.0,Newham,Private room in condo,Private room,115.81,100.0
+51.48796,0.06424,1,1.5,1.0,1.0,1.0,Greenwich,Private room in home,Private room,62.42,74.0
+51.54224,-0.04681,3,1.0,1.0,0.0,3.0,Hackney,Entire townhouse,Entire home/apt,149.63,198.33
+51.52502,0.213,3,1.0,2.0,2.0,1.0,Havering,Entire home,Entire home/apt,145.38,100.0
+51.5649,-0.10414,2,1.0,1.0,1.0,1.0,Hackney,Entire rental unit,Entire home/apt,88.28,129.0
+51.53657968578803,-0.1395216670100266,2,1.0,1.0,1.0,1.0,Camden,Private room in rental unit,Private room,97.98,109.0
+51.55851,-0.11649,3,1.5,1.0,2.0,3.0,Islington,Private room in home,Private room,107.68,110.0
+51.541901857916585,-0.0226053223013877,3,1.0,1.0,4.0,3.0,Tower Hamlets,Entire condo,Entire home/apt,154.15,129.33
+51.51261670778398,-0.0677195406457593,3,1.0,1.0,1.0,3.0,Tower Hamlets,Entire rental unit,Entire home/apt,158.43,161.9
+51.51512,-0.16155,1,1.0,1.0,1.0,1.0,Westminster,Room in boutique hotel,Private room,139.48,90.25
+51.45685,-0.08946,1,1.0,1.0,1.0,2.0,Southwark,Private room in home,Private room,74.06,90.0
+51.47148,-0.18706,2,1.0,1.0,1.0,2.0,Hammersmith and Fulham,Entire condo,Entire home/apt,170.12,140.36
+51.56346986544496,-0.0729494576721156,2,1.0,1.0,1.0,4.0,Hackney,Entire rental unit,Entire home/apt,116.78,201.25
+51.37559835610149,0.1002914576594774,4,1.0,0.0,2.0,1.0,Bromley,Entire rental unit,Entire home/apt,101.74,123.75
+51.54083014479186,-0.2122168670541586,6,1.0,2.0,3.0,2.0,Brent,Entire rental unit,Entire home/apt,239.6,181.0
+51.53141350184497,-0.0920483050335733,3,1.0,1.0,2.0,1.0,Hackney,Entire rental unit,Entire home/apt,158.75,219.0
+51.4928601787533,-0.1816422603025693,8,3.0,4.0,4.0,3.0,Kensington and Chelsea,Entire condo,Entire home/apt,589.79,800.0
+51.4237,0.01584,10,2.0,2.0,2.0,1.0,Bromley,Entire home,Entire home/apt,272.0,514.0
+51.53754881785069,-0.2496178090015897,4,1.0,1.0,3.0,1.0,Brent,Private room in home,Private room,74.17,80.0
+51.53043,-0.10558,6,2.0,3.0,3.0,3.0,Islington,Entire condo,Entire home/apt,398.8,357.0

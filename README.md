@@ -15,31 +15,36 @@
 mlops-project-gontar-kristina/
 ├── .github/
 │   └── workflows/
-│       └── tests.yml         # CI, запуск pytest в GitHub Actions
+│       └── tests.yml          # CI, запуск pytest в GitHub Actions
 ├── notebooks/
-│   ├── 01_training.ipynb     # обучение модели
-│   └── 02_pipeline.ipynb     # sklearn Pipeline, сохранение model.pkl
-│   └── 03_mlflow.ipynb       # эксперименты MLflow
+│   ├── 01_training.ipynb      # обучение модели
+│   └── 02_pipeline.ipynb      # sklearn Pipeline, сохранение model.pkl
+│   └── 03_mlflow.ipynb        # эксперименты MLflow
 ├── src/
-│   ├── train.py              # скрипт обучения
-│   └── api.py                # FastAPI-приложение
+│   ├── train.py               # скрипт обучения
+│   └── api.py                 # FastAPI-приложение
 ├── artifacts/
-│   └── .gitkeep              # папка для локального model.pkl (в Git не хранится)
+│   └── .gitkeep               # папка для локального model.pkl (в Git не хранится)
 ├── tests/
-│   ├── conftest.py           # общие заготовки для тестов
-│   ├── test_data.py          # чтение и подготовка данных
-│   ├── test_pipeline.py      # преобразования, предсказания, сохранение Pipeline
-│   └── test_api.py           # запрос POST /predict
-├── pytest.ini                # настройки pytest
-├── requirements-test.txt     # зависимости для запуска тестов
-├── Dockerfile.train          # образ для обучения
-├── Dockerfile.api            # образ для API
-├── requirements-train.txt    # зависимости контейнера обучения
-├── requirements-api.txt      # зависимости контейнера API
-├── compose.yaml              # запуск сервисов train и api
-├── .env.example              # шаблон переменных окружения (параметры и ключи S3)
-├── .dockerignore             # что не попадает в Docker-образ
-├── .gitignore                # что не попадает в Git
+│   ├── conftest.py            # общие заготовки для тестов
+│   ├── test_data.py           # чтение и подготовка данных
+│   ├── test_pipeline.py       # преобразования, предсказания, сохранение Pipeline
+│   └── test_api.py            # запрос POST /predict
+├── sample_data/
+│   ├── predictions_base.csv   # базовая выборка с предсказаниями
+│   └── predictions_new.csv    # новая выборка с предсказаниями
+├── app.py                     # Streamlit-приложение для анализа предсказаний
+├── pytest.ini                 # настройки pytest
+├── Dockerfile.train           # образ для обучения
+├── Dockerfile.api             # образ для API
+├── requirements-train.txt     # зависимости контейнера обучения
+├── requirements-api.txt       # зависимости контейнера API
+├── requirements-test.txt      # зависимости для запуска тестов
+├── requirements-streamlit.txt # зависимости для запуска Streamlit-приложения
+├── compose.yaml               # запуск сервисов train и api
+├── .env.example               # шаблон переменных окружения (параметры и ключи S3)
+├── .dockerignore              # что не попадает в Docker-образ
+├── .gitignore                 # что не попадает в Git
 └── README.md
 ```
 
@@ -85,3 +90,14 @@ mlops-project-gontar-kristina/
 
 ## CI
 Workflow `.github/workflows/tests.yml` запускается при каждом `push` и `pull_request`. Результаты запусков видны на вкладке **Actions** репозитория.
+
+## Streamlit
+`app.py` локальное приложение для анализа результатов инференса. Оно принимает CSV с предсказаниями и показывает число объектов,
+статистики и распределение предсказаний, а также сравнивает базовую и новую выборки.
+
+Запуск:
+```bash
+pip install -r requirements-streamlit.txt
+streamlit run app.py
+```
+Готовые CSV для примера лежат в `sample_data/`. Это предсказания модели на объявлениях из тестовой выборки: `predictions_base.csv` - это случайная половина, `predictions_new.csv` - это оставшиеся объявления на 4 и более гостей.
