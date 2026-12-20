@@ -22,6 +22,13 @@ mlops-project-gontar-kristina/
 │   └── api.py                # FastAPI-приложение
 ├── artifacts/
 │   └── .gitkeep              # папка для локального model.pkl (в Git не хранится)
+├── tests/
+│   ├── conftest.py           # общие заготовки для тестов
+│   ├── test_data.py          # чтение и подготовка данных
+│   ├── test_pipeline.py      # преобразования, предсказания, сохранение Pipeline
+│   └── test_api.py           # запрос POST /predict
+├── pytest.ini                # настройки pytest
+├── requirements-test.txt     # зависимости для запуска тестов
 ├── Dockerfile.train          # образ для обучения
 ├── Dockerfile.api            # образ для API
 ├── requirements-train.txt    # зависимости контейнера обучения
@@ -69,3 +76,6 @@ mlops-project-gontar-kristina/
 
 ## Эксперименты (MLflow)
 В ноутбуке `notebooks/03_mlflow.ipynb` я подключила MLflow к обучению модели из `src/train.py`. Для каждого запуска MLflow записывает настройки модели (`n_estimators` и `max_depth`), результаты на тестовой выборке (MAE, RMSE, R^2) и сохраняет обученный Pipeline. Всего было сделано три запуска с разными параметрами, сравнение выведено в ноутбуке через mlflow.search_runs().
+
+## Тесты
+Тесты лежат в папке `tests/` и запускаются командой `pytest`. Они не требуют S3, Docker и полного обучения, так как чтение из S3 заменено искусственным клиентом, а модель обучается на маленьком наборе данных. Проверяется чтение и подготовка данных, преобразования и количество предсказаний Pipeline, сохранение и загрузка Pipeline, а также запрос `POST /predict` через FastAPI TestClient.
